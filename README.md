@@ -24,11 +24,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other         19 mins               ████████████████▒░░░░░░░░   65.63 %
-Typst         7 mins                ██████░░░░░░░░░░░░░░░░░░░   24.35 %
-C++           1 min                 █▓░░░░░░░░░░░░░░░░░░░░░░░   06.36 %
-Singularity   0 secs                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.66 %
-Markdown      0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.99 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
